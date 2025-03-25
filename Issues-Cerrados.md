@@ -1,5 +1,21 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #10: Prueba absurda
+**Creado:** 2025-03-25T17:17:54+00:00
+**Cerrado:** 2025-03-25T17:18:01+00:00
+
+Sin descripción
+
+---
+
+## #9: agregando una operacion para desplegar el pipeline
+**Creado:** 2025-03-25T17:16:45+00:00
+**Cerrado:** 2025-03-25T17:18:02+00:00
+
+Agregamos código absurdo
+
+---
+
 ## #8: Merge pull request #1 from etec-integration-project/main
 **Creado:** 2025-03-25T13:08:09+00:00
 **Cerrado:** 2025-03-25T13:08:21+00:00
